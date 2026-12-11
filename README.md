@@ -69,4 +69,4 @@ Example of the expected result:
 
 ## Data and code credits
 Data: Palmer Penguins dataset (see Data source). Code: written for this assignment,
-released under the MIT License (see `LICENSE`).
+released under the MIT License (see `LICENSE`). Claude was used for general guidance on this assignment and for troubleshooting purposes, in accordance with the same standards presented in the CLAUDE.md files from the labs.
